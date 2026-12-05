@@ -1,0 +1,37 @@
+===== GAME SESSION =====
+Total games: 1
+Wins: 1
+Losses: 0
+Total score: 90
+========================
+===== GAME SESSION =====
+Total games: 1
+Wins: 0
+Losses: 1
+Total score: 0
+========================
+========== GAME RESULT ==========
+Word: SOFTWARE
+Result: LOST
+Attempts left: 0
+Guessed letters: [E, T, I, B, G, V, J, K]
+=================================
+
+========== GAME RESULT ==========
+Word: ELEPHANT
+Result: WON
+Attempts left: 4
+=================================
+
+========== GAME RESULT ==========
+Word: SUMMER
+Result: LOST
+Attempts left: 0
+=================================
+
+========== GAME RESULT ==========
+Word: CHOCOLATE
+Result: WON
+Attempts left: 4
+=================================
+
