@@ -83,13 +83,6 @@ Tests cover:
 - Tracking remaining attempts.
 - Saving results.
 
-## Future Improvements
-- Add difficulty levels.
-- Add more words.
-- Add word categories.
-- Create a graphical interface.
-
-
 ## Screenshots
 
 ### Game
